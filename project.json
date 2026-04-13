@@ -1,0 +1,21 @@
+{
+  "overview": "Surat Khazana is a premium eCommerce clothing store website for a shop in New Town, Mahabubnagar. It features a product catalog with inventory management, a seamless order placement flow with automatic WhatsApp notifications to the store owner, delivery availability checks by pincode, order tracking, and a full admin panel.",
+  "features": [
+    "Product catalog with images, descriptions, size and color variants",
+    "Order placement with automatic WhatsApp notification to owner",
+    "Delivery availability checker by pincode",
+    "Order tracking by Order ID",
+    "Admin panel for managing products, inventory, pincodes, and order statuses",
+    "Premium luxury clothing aesthetic, mobile-first responsive design"
+  ],
+  "category": "ecommerce",
+  "tags": [
+    "ecommerce",
+    "clothing",
+    "fashion",
+    "whatsapp",
+    "admin-panel",
+    "inventory"
+  ],
+  "last_updated": "2026-04-11T03:39:15.833Z"
+}
